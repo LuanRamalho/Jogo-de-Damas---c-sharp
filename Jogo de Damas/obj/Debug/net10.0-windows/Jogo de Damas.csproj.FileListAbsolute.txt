@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Damas\obj\Debug\net10.0-windows\Jogo de Damas.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Damas\obj\Debug\net10.0-windows\Jogo de Damas.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Damas\obj\Debug\net10.0-windows\Jogo de Damas.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Damas\obj\Debug\net10.0-windows\Jogo de Damas.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Damas\bin\Debug\net10.0-windows\Jogo de Damas.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Damas\bin\Debug\net10.0-windows\Jogo de Damas.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Damas\bin\Debug\net10.0-windows\Jogo de Damas.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Damas\bin\Debug\net10.0-windows\Jogo de Damas.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Damas\bin\Debug\net10.0-windows\Jogo de Damas.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Damas\obj\Debug\net10.0-windows\Jogo de Damas.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Damas\obj\Debug\net10.0-windows\refint\Jogo de Damas.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Damas\obj\Debug\net10.0-windows\Jogo de Damas.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Damas\obj\Debug\net10.0-windows\Jogo de Damas.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Damas\obj\Debug\net10.0-windows\ref\Jogo de Damas.dll
